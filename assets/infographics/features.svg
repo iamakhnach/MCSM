@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="622" viewBox="0 0 1280 622" role="img" aria-label="Всё, что нужно владельцу сервера" font-family="-apple-system, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif">
+<title>Всё, что нужно владельцу сервера</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14161b"/><stop offset="1" stop-color="#1f2230"/></linearGradient>
+<linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22c55e"/><stop offset="1" stop-color="#0ea5e9"/></linearGradient>
+<linearGradient id="accv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22c55e" stop-opacity=".28"/><stop offset="1" stop-color="#0ea5e9" stop-opacity=".12"/></linearGradient>
+<radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#22c55e" stop-opacity=".35"/><stop offset="1" stop-color="#22c55e" stop-opacity="0"/></radialGradient>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#ffffff" fill-opacity=".05"/></pattern>
+</defs>
+<rect width="1280" height="622" rx="24" fill="url(#bg)"/>
+<rect width="1280" height="622" rx="24" fill="url(#dots)"/>
+<text x="64" y="70" font-size="34" fill="#ffffff" font-weight="800" text-anchor="start" >Всё, что нужно владельцу сервера</text>
+<text x="64" y="102" font-size="17" fill="#9aa3c7" font-weight="400" text-anchor="start" >Двенадцать возможностей, которые закрывают весь путь</text>
+<rect x="64.0" y="132" width="273.0" height="120" rx="16" fill="url(#accv)" stroke="url(#acc)" stroke-width="2"/><circle cx="98.0" cy="170" r="16" fill="#4fd18b" fill-opacity=".18"/><circle cx="98.0" cy="170" r="6" fill="#4fd18b"/><text x="126.0" y="176" font-size="20" fill="#ffffff" font-weight="700" text-anchor="start" >Серверы и ядра</text>
+<text x="88.0" y="218" font-size="14.5" fill="#9aa3c7" font-weight="400" text-anchor="start" >Paper, Fabric, Forge, Bedrock</text>
+<rect x="357.0" y="132" width="273.0" height="120" rx="16" fill="#1b1e28" stroke="#ffffff" stroke-opacity=".08"/><circle cx="391.0" cy="170" r="16" fill="#4fd18b" fill-opacity=".18"/><circle cx="391.0" cy="170" r="6" fill="#4fd18b"/><text x="419.0" y="176" font-size="20" fill="#ffffff" font-weight="700" text-anchor="start" >Моды и сборки</text>
+<text x="381.0" y="218" font-size="14.5" fill="#9aa3c7" font-weight="400" text-anchor="start" >.mrpack, .zip, Modrinth</text>
+<rect x="650.0" y="132" width="273.0" height="120" rx="16" fill="#1b1e28" stroke="#ffffff" stroke-opacity=".08"/><circle cx="684.0" cy="170" r="16" fill="#f5b84b" fill-opacity=".18"/><circle cx="684.0" cy="170" r="6" fill="#f5b84b"/><text x="712.0" y="176" font-size="20" fill="#ffffff" font-weight="700" text-anchor="start" >Набор для игроков</text>
+<text x="674.0" y="218" font-size="14.5" fill="#9aa3c7" font-weight="400" text-anchor="start" >один архив с модами и гидом</text>
+<rect x="943.0" y="132" width="273.0" height="120" rx="16" fill="#1b1e28" stroke="#ffffff" stroke-opacity=".08"/><circle cx="977.0" cy="170" r="16" fill="#f5b84b" fill-opacity=".18"/><circle cx="977.0" cy="170" r="6" fill="#f5b84b"/><text x="1005.0" y="176" font-size="20" fill="#ffffff" font-weight="700" text-anchor="start" >Как зайти</text>
+<text x="967.0" y="218" font-size="14.5" fill="#9aa3c7" font-weight="400" text-anchor="start" >адреса и отчёт о доступности</text>
+<rect x="64.0" y="272" width="273.0" height="120" rx="16" fill="#1b1e28" stroke="#ffffff" stroke-opacity=".08"/><circle cx="98.0" cy="310" r="16" fill="#6e8cff" fill-opacity=".18"/><circle cx="98.0" cy="310" r="6" fill="#6e8cff"/><text x="126.0" y="316" font-size="20" fill="#ffffff" font-weight="700" text-anchor="start" >Консоль</text>
+<text x="88.0" y="358" font-size="14.5" fill="#9aa3c7" font-weight="400" text-anchor="start" >подсказки, поиск, экспорт</text>
+<rect x="357.0" y="272" width="273.0" height="120" rx="16" fill="#1b1e28" stroke="#ffffff" stroke-opacity=".08"/><circle cx="391.0" cy="310" r="16" fill="#6e8cff" fill-opacity=".18"/><circle cx="391.0" cy="310" r="6" fill="#6e8cff"/><text x="419.0" y="316" font-size="20" fill="#ffffff" font-weight="700" text-anchor="start" >Игроки</text>
+<text x="381.0" y="358" font-size="14.5" fill="#9aa3c7" font-weight="400" text-anchor="start" >кик, бан, белый список, история</text>
+<rect x="650.0" y="272" width="273.0" height="120" rx="16" fill="#1b1e28" stroke="#ffffff" stroke-opacity=".08"/><circle cx="684.0" cy="310" r="16" fill="#6e8cff" fill-opacity=".18"/><circle cx="684.0" cy="310" r="6" fill="#6e8cff"/><text x="712.0" y="316" font-size="20" fill="#ffffff" font-weight="700" text-anchor="start" >Миры</text>
+<text x="674.0" y="358" font-size="14.5" fill="#9aa3c7" font-weight="400" text-anchor="start" >выбор, импорт, настройки мира</text>
+<rect x="943.0" y="272" width="273.0" height="120" rx="16" fill="#1b1e28" stroke="#ffffff" stroke-opacity=".08"/><circle cx="977.0" cy="310" r="16" fill="#6e8cff" fill-opacity=".18"/><circle cx="977.0" cy="310" r="6" fill="#6e8cff"/><text x="1005.0" y="316" font-size="20" fill="#ffffff" font-weight="700" text-anchor="start" >Мониторинг</text>
+<text x="967.0" y="358" font-size="14.5" fill="#9aa3c7" font-weight="400" text-anchor="start" >CPU, память, TPS, диск, сеть</text>
+<rect x="64.0" y="412" width="273.0" height="120" rx="16" fill="#1b1e28" stroke="#ffffff" stroke-opacity=".08"/><circle cx="98.0" cy="450" r="16" fill="#a78bfa" fill-opacity=".18"/><circle cx="98.0" cy="450" r="6" fill="#a78bfa"/><text x="126.0" y="456" font-size="20" fill="#ffffff" font-weight="700" text-anchor="start" >Резервные копии</text>
+<text x="88.0" y="498" font-size="14.5" fill="#9aa3c7" font-weight="400" text-anchor="start" >расписание и восстановление</text>
+<rect x="357.0" y="412" width="273.0" height="120" rx="16" fill="#1b1e28" stroke="#ffffff" stroke-opacity=".08"/><circle cx="391.0" cy="450" r="16" fill="#a78bfa" fill-opacity=".18"/><circle cx="391.0" cy="450" r="6" fill="#a78bfa"/><text x="419.0" y="456" font-size="20" fill="#ffffff" font-weight="700" text-anchor="start" >Команда</text>
+<text x="381.0" y="498" font-size="14.5" fill="#9aa3c7" font-weight="400" text-anchor="start" >приглашения и уровни доступа</text>
+<rect x="650.0" y="412" width="273.0" height="120" rx="16" fill="#1b1e28" stroke="#ffffff" stroke-opacity=".08"/><circle cx="684.0" cy="450" r="16" fill="#a78bfa" fill-opacity=".18"/><circle cx="684.0" cy="450" r="6" fill="#a78bfa"/><text x="712.0" y="456" font-size="20" fill="#ffffff" font-weight="700" text-anchor="start" >Веб-панель</text>
+<text x="674.0" y="498" font-size="14.5" fill="#9aa3c7" font-weight="400" text-anchor="start" >то же самое в браузере</text>
+<rect x="943.0" y="412" width="273.0" height="120" rx="16" fill="#1b1e28" stroke="#ffffff" stroke-opacity=".08"/><circle cx="977.0" cy="450" r="16" fill="#f472b6" fill-opacity=".18"/><circle cx="977.0" cy="450" r="6" fill="#f472b6"/><text x="1005.0" y="456" font-size="20" fill="#ffffff" font-weight="700" text-anchor="start" >Обновления</text>
+<text x="967.0" y="498" font-size="14.5" fill="#9aa3c7" font-weight="400" text-anchor="start" >автопоиск и установка версий</text>
+<text x="64" y="598" font-size="15" fill="#9aa3c7" font-weight="400" text-anchor="start" >Интерфейс на русском и английском, восемь тем оформления.</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-label="MCSM" font-family="-apple-system, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif">
+<title>MCSM</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14161b"/><stop offset="1" stop-color="#1f2230"/></linearGradient>
+<linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22c55e"/><stop offset="1" stop-color="#0ea5e9"/></linearGradient>
+<linearGradient id="accv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22c55e" stop-opacity=".28"/><stop offset="1" stop-color="#0ea5e9" stop-opacity=".12"/></linearGradient>
+<radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#22c55e" stop-opacity=".35"/><stop offset="1" stop-color="#22c55e" stop-opacity="0"/></radialGradient>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#ffffff" fill-opacity=".05"/></pattern>
+</defs>
+<rect width="1280" height="420" rx="24" fill="url(#bg)"/>
+<rect width="1280" height="420" rx="24" fill="url(#dots)"/>
+<circle cx="1040" cy="210" r="320" fill="url(#glow)"/><text x="64" y="150" font-size="110" fill="#ffffff" font-weight="800" text-anchor="start" letter-spacing="2">MCSM</text>
+<text x="64" y="214" font-size="24" fill="#e8eaf2" font-weight="600" text-anchor="start" >Менеджер Minecraft-серверов для macOS и Windows</text>
+<text x="64" y="254" font-size="24" fill="url(#acc)" font-weight="700" text-anchor="start" >Создание, запуск, моды и копии — из одного окна</text>
+<rect x="64" y="350" width="70.0" height="30" rx="15" fill="#6e8cff" fill-opacity=".16" stroke="#6e8cff" stroke-opacity=".5"/><text x="99.0" y="370" font-size="14" fill="#6e8cff" font-weight="600" text-anchor="middle" >macOS</text>
+<rect x="146.0" y="350" width="86.80000000000001" height="30" rx="15" fill="#a78bfa" fill-opacity=".16" stroke="#a78bfa" stroke-opacity=".5"/><text x="189.4" y="370" font-size="14" fill="#a78bfa" font-weight="600" text-anchor="middle" >Windows</text>
+<rect x="244.8" y="350" width="296.8" height="30" rx="15" fill="#4fd18b" fill-opacity=".16" stroke="#4fd18b" stroke-opacity=".5"/><text x="393.20000000000005" y="370" font-size="14" fill="#4fd18b" font-weight="600" text-anchor="middle" >Paper · Fabric · Forge · Bedrock</text>
+<rect x="553.6" y="350" width="170.8" height="30" rx="15" fill="#f5b84b" fill-opacity=".16" stroke="#f5b84b" stroke-opacity=".5"/><text x="639.0" y="370" font-size="14" fill="#f5b84b" font-weight="600" text-anchor="middle" >.NET 9 · Avalonia</text>
+<rect x="736.4000000000001" y="350" width="86.80000000000001" height="30" rx="15" fill="#f472b6" fill-opacity=".16" stroke="#f472b6" stroke-opacity=".5"/><text x="779.8000000000001" y="370" font-size="14" fill="#f472b6" font-weight="600" text-anchor="middle" >RU | EN</text>
+<rect x="790" y="70" width="420" height="270" rx="18" fill="#1b1e28" stroke="#ffffff" stroke-opacity=".12"/><rect x="790" y="70" width="420" height="270" rx="18" fill="url(#accv)"/><text x="814" y="110" font-size="20" fill="#ffffff" font-weight="700" text-anchor="start" >Выживание с друзьями</text>
+<text x="814" y="132" font-size="13" fill="#9aa3c7" font-weight="400" text-anchor="start" >Paper 26.3 · порт 25565</text>
+<rect x="1100" y="92" width="88" height="26" rx="13" fill="#4fd18b" fill-opacity=".18" stroke="#4fd18b" stroke-opacity=".6"/><text x="1144" y="110" font-size="13" fill="#4fd18b" font-weight="700" text-anchor="middle" >Запущен</text>
+<text x="814" y="178" font-size="12" fill="#8b93b8" font-weight="400" text-anchor="start" >Игроки</text>
+<text x="814" y="204" font-size="18" fill="#ffffff" font-weight="700" text-anchor="start" >0 / 20</text>
+<text x="946" y="178" font-size="12" fill="#8b93b8" font-weight="400" text-anchor="start" >TPS</text>
+<text x="946" y="204" font-size="18" fill="#ffffff" font-weight="700" text-anchor="start" >20,0</text>
+<text x="1078" y="178" font-size="12" fill="#8b93b8" font-weight="400" text-anchor="start" >Java</text>
+<text x="1078" y="204" font-size="18" fill="#ffffff" font-weight="700" text-anchor="start" >25 (сама)</text>
+<g transform="translate(814,230)"><path d="M0,40 C20,30 30,48 50,34 S80,10 100,26 S140,44 160,22 S200,6 220,18 S260,40 280,16 S330,8 372,14" fill="none" stroke="#22c55e" stroke-width="3" stroke-linecap="round"/><path d="M0,40 C20,30 30,48 50,34 S80,10 100,26 S140,44 160,22 S200,6 220,18 S260,40 280,16 S330,8 372,14 L372,60 L0,60 z" fill="#22c55e" fill-opacity=".12"/></g><text x="814" y="320" font-size="13" fill="#9aa3c7" font-weight="400" text-anchor="start" font-family="Menlo, Consolas, monospace">Java и ядро MCSM скачал сам</text>
+</svg>
